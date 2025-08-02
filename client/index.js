@@ -22,7 +22,7 @@ const rl = readline.createInterface({
 });
 
 
-mcpClient.connect(new SSEClientTransport(new URL("http://localhost:3001/sse")))
+mcpClient.connect(new SSEClientTransport(new URL("http://localhost:3000/sse")))
     .then(async () => {
 
         console.log("Connected to mcp server")
@@ -123,4 +123,3 @@ async function chatLoop(toolCall) {
     chatLoop()
 
 }
-
